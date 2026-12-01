@@ -7,5 +7,5 @@ This portfolio highlights my technical skills, professional experience, and prac
 
 **Core Skills:** Python | SQL | Excel | Tableau | Power BI | Data Visualization | Statistical Analysis
 
-**Portfolio Website:** [View My Portfolio](https://YOUR-USERNAME.github.io/data-analyst-portfolio/)
+**Portfolio Website:** [View My Portfolio](https://tanusnigdhabiswas.github.io/portfolio/)
 
