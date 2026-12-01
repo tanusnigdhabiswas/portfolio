@@ -1,0 +1,262 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Tanusnigdha Biswas Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap">
+<style>
+/* Layout: single column, left-aligned, sticky slim nav, projects as full-width rows with a key-metric rail */
+:root{
+  --bg:#f7f8f8; --surface:#ffffff; --fg:#14201f; --muted:#56635f; --line:#dde3e1;
+  --accent:#0f6e66; --accent-soft:#e1f1ee; --bar:#b9c6c3;
+  --display:'Manrope',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1716; --surface:#16211f; --fg:#e7eeec; --muted:#9aaaa6; --line:#26352f; --accent:#4cc3b5; --accent-soft:#17302c; --bar:#33433f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1716; --surface:#16211f; --fg:#e7eeec; --muted:#9aaaa6; --line:#26352f; --accent:#4cc3b5; --accent-soft:#17302c; --bar:#33433f; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--body);padding-block:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:900px;margin:0 auto}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:9}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px;flex-wrap:wrap}
+nav b{font:700 15px var(--display)}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:14px}
+nav ul a{color:var(--muted)}
+nav ul a:hover{color:var(--accent);text-decoration:none}
+header.hero{padding-block:72px 56px}
+.eyebrow{font:600 12px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(2.4rem,6vw,3.8rem);font-weight:800;letter-spacing:-.02em}
+.role{font:600 1.25rem var(--display);color:var(--muted);margin:10px 0 24px}
+.lede{max-width:62ch;font-size:1.08rem;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--fg);font-weight:500;font-size:14px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.btn:hover{text-decoration:none;border-color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:48px}
+.stats div{background:var(--surface);padding:18px 20px}
+.stats b{display:block;font:800 1.7rem var(--display);font-variant-numeric:tabular-nums}
+.stats span{font-size:13px;color:var(--muted)}
+section{padding-block:56px;border-top:1px solid var(--line)}
+section>h2{font-size:1.7rem;font-weight:700;margin-bottom:28px}
+.project{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:32px;padding-block:32px;border-top:1px solid var(--line)}
+.project:first-of-type{border-top:0;padding-top:0}
+.project h3{font-size:1.35rem;font-weight:700;margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0;list-style:none}
+.tags li{font-size:12px;padding:2px 9px;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-weight:500}
+.project ul.pts{margin:0 0 18px;padding-left:18px;color:var(--fg)}
+.project ul.pts li{margin-bottom:8px}
+.links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:500}
+.rail{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px;align-self:start;min-width:0}
+.rail .k{font:800 2rem var(--display);color:var(--accent);line-height:1.1;font-variant-numeric:tabular-nums}
+.rail .l{font-size:13px;color:var(--muted);margin:2px 0 14px}
+.rail .k:last-child,.rail .l:last-child{margin-bottom:0}
+.bars{display:grid;gap:10px;margin-top:4px}
+.bar{display:grid;grid-template-columns:64px 1fr 36px;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.bar i{display:block;height:10px;border-radius:2px;background:var(--bar);width:var(--w)}
+.bar.top i{background:var(--accent)}
+.bar em{font-style:normal;color:var(--muted);text-align:right}
+.cap{font-size:12px;color:var(--muted);margin:0 0 10px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px 32px}
+.skills h3{font:600 12px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.skills p{margin:0;font-size:15px}
+.job{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding-block:22px;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.job .when{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.job h3{font-size:1.1rem;font-weight:700}
+.job .org{color:var(--muted);font-size:14px;margin:2px 0 10px}
+.job ul{margin:0;padding-left:18px}
+.job li{margin-bottom:6px}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px 32px}
+.edu h3{font:600 12px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.edu p{margin:0 0 6px;font-size:15px}
+.contact p{max-width:56ch;margin:0 0 20px}
+.mail{font:700 clamp(1.2rem,3.6vw,1.8rem) var(--display);word-break:break-all}
+footer{padding-block:28px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+@media (max-width:720px){
+  .project{grid-template-columns:1fr;gap:20px}
+  .job{grid-template-columns:1fr;gap:4px}
+  header.hero{padding-block:48px 40px}
+  nav ul{gap:14px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+
+<nav><div class="wrap">
+  <b>Tanusnigdha Biswas</b>
+  <ul><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<div class="wrap">
+<header class="hero">
+  <p class="eyebrow">Data Analyst</p>
+  <h1>Tanusnigdha Biswas</h1>
+  <p class="role">Python · SQL · Advanced Excel · Tableau</p>
+  <p class="lede">Early-career data analyst with two years of experience building tracking and reporting frameworks and leading a small team. I take a raw dataset through cleaning, validation and quality checks to a client-ready report, and turn the analysis into clear business recommendations.</p>
+  <div class="cta">
+    <a class="btn primary" href="#projects">View projects</a>
+    <a class="btn" href="https://github.com/tanusnigdhabiswas" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://public.tableau.com/app/profile/tanusnigdha.biswas/vizzes" target="_blank" rel="noopener">Tableau Public</a>
+    <a class="btn" href="https://linkedin.com/in/tanusnigdhabiswas" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <div class="stats">
+    <div><b>3</b><span>Published end-to-end projects</span></div>
+    <div><b>1.07M</b><span>Transactions cleaned and analysed</span></div>
+    <div><b>54 min → 15 s</b><span>Monthly reporting cycle</span></div>
+    <div><b>2 yrs</b><span>Tracking and reporting work</span></div>
+  </div>
+</header>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <article class="project">
+    <div>
+      <h3>Ad Platform ROAS Analysis</h3>
+      <ul class="tags"><li>Python</li><li>Pandas</li><li>SciPy</li><li>Seaborn</li><li>Tableau</li></ul>
+      <ul class="pts">
+        <li>Compared return on ad spend across ~1,800 campaigns on three ad platforms and five industries. TikTok Ads returned more than double Google Ads.</li>
+        <li>Ran a one-way ANOVA on ROAS by platform (F = 107.65, p &lt; 0.001), confirming the gap is statistically significant and not sampling noise.</li>
+        <li>Industry explained far less variation than platform: ROAS ranged 6.03–6.83 across industries (13% spread) against 4.11–9.54 across platforms (132% spread).</li>
+      </ul>
+      <div class="links">
+        <a href="https://public.tableau.com/app/profile/tanusnigdha.biswas/viz/AdPlatformROASAnalysis/ROASOverview" target="_blank" rel="noopener">Tableau dashboard ↗</a>
+        <a href="https://github.com/tanusnigdhabiswas/ad-campaign-performance" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+    <aside class="rail" aria-label="ROAS by platform">
+      <p class="cap">ROAS, $ returned per $1 spent</p>
+      <div class="bars">
+        <div class="bar top"><span>TikTok</span><i style="--w:100%"></i><em>9.54</em></div>
+        <div class="bar"><span>Meta</span><i style="--w:72.5%"></i><em>6.92</em></div>
+        <div class="bar"><span>Google</span><i style="--w:43.1%"></i><em>4.11</em></div>
+      </div>
+    </aside>
+  </article>
+
+  <article class="project">
+    <div>
+      <h3>Customer Segmentation using RFM Analysis</h3>
+      <ul class="tags"><li>Python</li><li>PostgreSQL</li><li>Tableau</li></ul>
+      <ul class="pts">
+        <li>Processed ~1.07M raw retail transactions (UCI Online Retail II) into a clean base of 4,314 customers, with cleaning and validation rules that removed duplicates, cancelled orders and negative-value rows.</li>
+        <li>Built the same pipeline in both Python and PostgreSQL so every figure could be reconciled against an independent calculation before reporting.</li>
+        <li>926 “Champions” (21% of customers) generate 65% of £8.8M revenue, while 1,348 At Risk and Lost customers (£479K spend) form a costed re-engagement target.</li>
+      </ul>
+      <div class="links">
+        <a href="https://public.tableau.com/app/profile/tanusnigdha.biswas/viz/RFM_Customer_Segmentation_17887089616080/RFMAnalysisDashboard" target="_blank" rel="noopener">Tableau dashboard ↗</a>
+        <a href="https://github.com/tanusnigdhabiswas/CustomerSegmentation_RFM_Analysis" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+    <aside class="rail" aria-label="Key results">
+      <div class="k">21% → 65%</div><div class="l">of revenue from Champions</div>
+      <div class="k">4,314</div><div class="l">customers from ~1.07M rows</div>
+      <div class="k">£479K</div><div class="l">at-risk and lost spend to win back</div>
+    </aside>
+  </article>
+
+  <article class="project">
+    <div>
+      <h3>Hospital Appointment No-Show Reporting Pack</h3>
+      <ul class="tags"><li>Advanced Excel</li><li>Power Query</li><li>Tableau</li></ul>
+      <ul class="pts">
+        <li>Built a refreshable Excel workbook that uses Power Query to clean and load 3 months of raw appointment data (110,323 appointments) and pivot tables with slicers to feed a one-page KPI summary.</li>
+        <li>Added a reconciliation step that flags when source and summary totals do not tie. It cut the monthly reporting cycle from 54 minutes to 15 seconds and caught two real data bugs during testing.</li>
+        <li>Appointments booked over 30 days ahead were missed at 33.0%, against 4.7% for same-day bookings. The apparent SMS-reminder effect was explained by booking lead time, not the reminder itself (Simpson’s Paradox).</li>
+      </ul>
+      <div class="links">
+        <a href="https://public.tableau.com/app/profile/tanusnigdha.biswas/viz/Hospital-no-show-reporting/Overview" target="_blank" rel="noopener">Tableau dashboard ↗</a>
+        <a href="https://github.com/tanusnigdhabiswas/hospital-no-show-reporting" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+    <aside class="rail" aria-label="Key results">
+      <div class="k">54 min → 15 s</div><div class="l">monthly reporting cycle</div>
+      <div class="k">33.0% vs 4.7%</div><div class="l">no-show rate, booked 30+ days ahead vs same day</div>
+    </aside>
+  </article>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Python</h3><p>Pandas, NumPy, SciPy, Scikit-learn, Matplotlib, Seaborn</p></div>
+    <div><h3>SQL &amp; Databases</h3><p>PostgreSQL, MySQL, Microsoft SQL Server. Joins, CTEs, window functions</p></div>
+    <div><h3>Reporting &amp; Visualization</h3><p>Advanced Excel (pivot tables, formulae, Power Query, dashboards), Tableau, Power BI, PowerPoint, Monday.com</p></div>
+    <div><h3>Analysis</h3><p>Data cleaning and validation, quality checks, EDA, cohort and retention analysis, segmentation, A/B testing, regression</p></div>
+    <div><h3>Tools</h3><p>Git, GitHub, Jupyter Notebook, Microsoft Office, Claude, ChatGPT, Gemini</p></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="job">
+    <div class="when">Sep 2025 – Present</div>
+    <div>
+      <h3>Lead Curriculum Designer &amp; Team Lead</h3>
+      <div class="org">Contour Education · Remote, Australia</div>
+      <ul><li>Analysed learner performance data and built reporting frameworks that turned assessment results into specific, data-driven curriculum changes. Led a small team delivering against them.</li></ul>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when">May 2025 – Aug 2025</div>
+    <div>
+      <h3>Senior Faculty &amp; Lead Content Designer</h3>
+      <div class="org">The Academic City School (Allen Career Institute)</div>
+      <ul><li>Evaluated academic performance data to pinpoint learning gaps at cohort and student level, then used the findings to redesign content and lift instructional outcomes.</li></ul>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when">Dec 2024 – May 2025</div>
+    <div>
+      <h3>Visiting Research Student</h3>
+      <div class="org">Raman Research Institute, Bangalore</div>
+      <ul><li>Analysed large-scale experimental data in Cold Atom Physics, identifying patterns and drawing scientific conclusions. Proposed data-driven solutions to support research outcomes.</li></ul>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when">May 2024 – Nov 2024</div>
+    <div>
+      <h3>Physics Educator</h3>
+      <div class="org">CB Classes</div>
+      <ul><li>Tracked student performance through Excel-based reporting, maintaining records and monitoring progress trends to flag at-risk students early.</li></ul>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when">Sep 2023 – Nov 2024</div>
+    <div>
+      <h3>Independent Learning Analyst</h3>
+      <div class="org">Self Employed</div>
+      <ul><li>Mentored students, assessed performance, identified knowledge gaps, and adapted teaching strategies based on individual learning progress.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education &amp; Certifications</h2>
+  <div class="edu">
+    <div><h3>Education</h3><p>M.Sc. Physics, St. Xavier’s College (CU)</p><p>B.Sc. Physics, University of Calcutta</p></div>
+    <div><h3>Certifications</h3><p>Google Data Analytics Professional Certificate</p><p>IBM Data Analyst Professional Certificate</p></div>
+    <div><h3>Languages</h3><p>English, Bengali, Hindi, French (beginner)</p></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Get in touch</h2>
+  <p>Open to data analyst roles. The quickest way to reach me is by email.</p>
+  <a class="mail" href="mailto:tanusnigdhabiswas@gmail.com">tanusnigdhabiswas@gmail.com</a>
+  <div class="cta" style="margin-top:20px">
+    <a class="btn" href="https://linkedin.com/in/tanusnigdhabiswas" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/tanusnigdhabiswas" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://public.tableau.com/app/profile/tanusnigdha.biswas/vizzes" target="_blank" rel="noopener">Tableau Public</a>
+  </div>
+</section>
+
+<footer>© 2026 Tanusnigdha Biswas</footer>
+</div>
+
+</body></html>
